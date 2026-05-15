@@ -18,7 +18,7 @@ bcrypt==4.2.1
 
 # --- AI gateway / outbound ---
 httpx==0.28.1
-tiktoken==0.8.0
+tiktoken==0.13.0
 
 # --- Realtime ---
 redis==5.2.1
