@@ -1,0 +1,675 @@
+{
+  "common": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "confirm": "Confirm",
+    "close": "Close",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No",
+    "or": "or",
+    "and": "and",
+    "status": "Status",
+    "action": "Action",
+    "time": "Time",
+    "score": "Score",
+    "rank": "Rank",
+    "language": "Language",
+    "download": "Download"
+  },
+  "nav": {
+    "home": "Home",
+    "contests": "Contests",
+    "about": "About",
+    "admin": "Admin Console",
+    "createContest": "Create Contest",
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "home": {
+    "hero": {
+      "title": "VibeArena",
+      "subtitle": "The Fair AI Coding Competition Platform",
+      "description": "Where your skills matter, not your wallet. Equal resources, fair competition, pure coding excellence.",
+      "tagline": "No Pay-to-Win. Just Pure Skill.",
+      "startNow": "Start Competing",
+      "learnMore": "Learn More",
+      "tryDemo": "Try Demo",
+      "forOrganizers": "For Organizers"
+    },
+    "advantages": {
+      "title": "Why VibeArena?",
+      "subtitle": "The world's first truly fair AI-powered coding competition platform",
+      "fairPlay": {
+        "title": "Absolutely Fair Competition",
+        "description": "Every contestant gets identical GPU hours and token quotas in our secure sandbox. No premium tiers, no pay-to-win—just pure coding skills.",
+        "highlight": "Zero Pay-to-Win"
+      },
+      "resourceScoring": {
+        "title": "Resource-Aware Scoring",
+        "description": "Token consumption is factored into your score. Write efficient prompts, use AI wisely, and maximize your limited resources to climb the leaderboard.",
+        "highlight": "Efficiency Matters"
+      },
+      "claudeCode": {
+        "title": "Built-in Claude Code AI",
+        "description": "Our customized AI coding assistant automatically tracks every token used. Focus on problem-solving while we handle the accounting.",
+        "highlight": "Integrated & Transparent"
+      },
+      "vibeCoding": {
+        "title": "Embrace the Vibe Coding Era",
+        "description": "Traditional, Vibe, or Hybrid modes. Whether you code by hand or collaborate with AI, we have the perfect arena for you.",
+        "highlight": "Future of Coding"
+      }
+    },
+    "modes": {
+      "title": "Three Competition Modes",
+      "subtitle": "From classic algorithms to AI-powered development—choose your battle style",
+      "traditional": {
+        "name": "Traditional Mode",
+        "description": "Pure hand-written code, zero AI assistance. For purists who believe in the craft of coding.",
+        "features": ["100% human code", "Classic OJ experience", "Algorithm mastery"]
+      },
+      "vibe": {
+        "name": "Vibe Mode",
+        "description": "Code with AI as your pair programmer. Describe your vision, let AI implement. The future is here.",
+        "features": ["AI-first development", "Natural language coding", "Token-efficient wins"]
+      },
+      "hybrid": {
+        "name": "Hybrid Mode",
+        "description": "Best of both worlds. Write critical logic yourself, delegate boilerplate to AI. Strategic flexibility.",
+        "features": ["Flexible approach", "Strategic AI usage", "Skill + efficiency"]
+      }
+    },
+    "categories": {
+      "title": "Competition Categories",
+      "subtitle": "From algorithms to machine learning—find your competitive edge",
+      "algorithm": {
+        "name": "Algorithm Competitions",
+        "description": "Classic problems testing data structures, dynamic programming, and computational thinking"
+      },
+      "heuristic": {
+        "name": "Optimization Challenges",
+        "description": "NP-hard problems where approximate solutions and clever heuristics win the day"
+      },
+      "dataScience": {
+        "name": "Data Science",
+        "description": "ML model training, feature engineering, and predictive analytics competitions"
+      }
+    },
+    "features": {
+      "title": "Platform Features",
+      "subtitle": "Built for competitors, organizers, and sponsors alike",
+      "sandbox": {
+        "name": "Secure Sandbox",
+        "description": "Isolated environment with strict resource limits—everyone plays by the same rules"
+      },
+      "realtime": {
+        "name": "Live Leaderboard",
+        "description": "Watch rankings update in real-time as solutions get judged"
+      },
+      "leaderboard": {
+        "name": "Global Rankings",
+        "description": "Compete with developers worldwide and build your competitive profile"
+      },
+      "ai": {
+        "name": "Integrated AI Tools",
+        "description": "Claude Code AI assistant with automatic token tracking and usage analytics"
+      },
+      "tokenTracking": {
+        "name": "Token Analytics",
+        "description": "Real-time tracking of GPU and token usage with detailed consumption reports"
+      },
+      "fairness": {
+        "name": "Guaranteed Fairness",
+        "description": "Cryptographic verification ensures no contestant gets unfair resource advantages"
+      }
+    },
+    "forOrganizers": {
+      "title": "For Competition Organizers",
+      "subtitle": "Host world-class AI coding competitions with zero infrastructure headaches",
+      "features": {
+        "setup": {
+          "title": "One-Click Setup",
+          "description": "Launch competitions in minutes. Define problems, set resource limits, and go live."
+        },
+        "customize": {
+          "title": "Full Customization",
+          "description": "Configure GPU types, token budgets, scoring weights, and available AI models."
+        },
+        "analytics": {
+          "title": "Rich Analytics",
+          "description": "Track participation, submission patterns, and resource usage in real-time."
+        },
+        "branding": {
+          "title": "White-Label Ready",
+          "description": "Custom branding and dedicated competition pages for your organization."
+        }
+      },
+      "cta": "Start Organizing"
+    },
+    "forSponsors": {
+      "title": "For Sponsors",
+      "subtitle": "Connect with top AI-native developers and showcase your brand",
+      "features": {
+        "visibility": {
+          "title": "Premium Visibility",
+          "description": "Your brand front and center during competitions with engaged developer audiences."
+        },
+        "talent": {
+          "title": "Talent Pipeline",
+          "description": "Identify and recruit top performers who excel in AI-assisted development."
+        },
+        "community": {
+          "title": "Community Impact",
+          "description": "Support the future of programming and build goodwill in the developer community."
+        }
+      },
+      "cta": "Become a Sponsor"
+    },
+    "stats": {
+      "users": "Developers",
+      "contests": "Competitions",
+      "submissions": "Submissions",
+      "countries": "Countries",
+      "fairness": "100% Fair"
+    },
+    "cta": {
+      "title": "Ready to Prove Your Skills?",
+      "description": "Join the fairest AI coding competition platform. No pay-to-win, just pure talent.",
+      "button": "Sign Up Free",
+      "secondary": "Browse Contests"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "subtitle": "Welcome back to VibeArena",
+      "email": "Email",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up now",
+      "demoAccounts": "Demo Accounts",
+      "adminAccount": "Admin",
+      "userAccount": "User"
+    },
+    "register": {
+      "title": "Register",
+      "subtitle": "Create your VibeArena account",
+      "username": "Username",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "agreeTerms": "I agree to the Terms of Service and Privacy Policy",
+      "hasAccount": "Already have an account?",
+      "signIn": "Sign in now",
+      "passwordStrength": "Password Strength",
+      "weak": "Weak",
+      "medium": "Medium",
+      "strong": "Strong"
+    },
+    "verifying": "Verifying your email...",
+    "pleaseWait": "Please wait while we verify your email address.",
+    "verificationSuccess": "Email Verified!",
+    "verificationFailed": "Verification Failed",
+    "emailVerified": "Your email has been successfully verified. You can now login.",
+    "redirecting": "Redirecting to homepage...",
+    "backToLogin": "Back to Login",
+    "emailVerificationRequired": "Please verify your email",
+    "emailVerificationSent": "We've sent a verification email to your inbox. Please check your email and click the verification link.",
+    "resendVerification": "Resend verification email",
+    "resendSuccess": "Verification email sent! Please check your inbox.",
+    "usernameRequired": "Username is required",
+    "usernameTaken": "This username is already taken",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Please enter a valid email address",
+    "passwordRequired": "Password is required",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "passwordMismatch": "Passwords do not match",
+    "loginFailed": "Invalid email or password",
+    "registerFailed": "Registration failed. Please try again.",
+    "forgotPasswordTitle": "Reset Password",
+    "forgotPasswordDesc": "Enter your email and we'll send you a reset link.",
+    "resetPasswordSent": "Password reset email sent! Please check your inbox."
+  },
+  "contest": {
+    "list": {
+      "title": "Contest List",
+      "subtitle": "Browse all available competitions",
+      "filterByMode": "Filter by mode",
+      "filterByCategory": "Filter by category",
+      "filterByStatus": "Filter by status",
+      "noContests": "No contests found matching your criteria",
+      "searchPlaceholder": "Search contests..."
+    },
+    "status": {
+      "upcoming": "Upcoming",
+      "active": "Active",
+      "ended": "Ended"
+    },
+    "mode": {
+      "traditional": "Traditional",
+      "vibe": "Vibe",
+      "hybrid": "Hybrid"
+    },
+    "category": {
+      "algorithm": "Algorithm",
+      "heuristic": "Heuristic",
+      "dataScience": "Data Science"
+    },
+    "detail": {
+      "description": "Problem Description",
+      "resources": "Resource Configuration",
+      "aiModels": "Available AI Models",
+      "startTime": "Start Time",
+      "endTime": "End Time",
+      "duration": "Duration",
+      "participants": "Participants",
+      "difficulty": "Difficulty",
+      "enterContest": "Enter Contest",
+      "registerContest": "Register",
+      "viewLeaderboard": "View Leaderboard",
+      "viewSubmissions": "View Submissions",
+      "rules": "Contest Rules"
+    },
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    },
+    "resources": {
+      "cpu": "CPU",
+      "memory": "Memory",
+      "timeout": "Timeout",
+      "gpu": "GPU"
+    }
+  },
+  "ide": {
+    "title": "Sandbox IDE",
+    "files": "Files",
+    "editor": "Editor",
+    "terminal": "Terminal",
+    "aiAssistant": "AI Assistant",
+    "run": "Run",
+    "submit": "Submit",
+    "settings": "Settings",
+    "reset": "Reset",
+    "selectLanguage": "Select Language",
+    "readOnly": "Read Only",
+    "noFileSelected": "Please select a file",
+    "terminalWelcome": "Welcome to VibeArena Terminal. Type 'help' for available commands.",
+    "terminalHelp": {
+      "title": "Available commands:",
+      "run": "Run code",
+      "test": "Run tests",
+      "submit": "Submit solution",
+      "clear": "Clear terminal",
+      "help": "Show help"
+    },
+    "aiChat": {
+      "placeholder": "Ask the AI assistant...",
+      "send": "Send",
+      "thinking": "AI is thinking...",
+      "disabled": "AI assistant is not available in traditional mode"
+    },
+    "vibeMode": {
+      "title": "Vibe Mode Enabled",
+      "description": "In Vibe mode, you can only write and modify code through the AI assistant. Describe what you want to implement in natural language and let AI generate the code for you.",
+      "openAI": "Open AI Assistant",
+      "readOnlyHint": "Vibe Mode · Type 'code' in terminal to start AI"
+    },
+    "viewFullProblem": "View full problem",
+    "sandbox": {
+      "pasteBlocked": "⚠️ Paste is disabled in Vibe mode. Please use AI assistant to write code.",
+      "dropBlocked": "⚠️ Drag and drop is disabled in sandbox.",
+      "uploadBlocked": "File upload is disabled in sandbox. Please use AI assistant to generate code."
+    },
+    "codeCommand": {
+      "help": "Launch VibeArena Code AI assistant",
+      "launching": "Launching VibeArena Code...\n\n  ██╗   ██╗██╗██████╗ ███████╗ █████╗ ██████╗ ███████╗███╗   ██╗ █████╗ \n  ██║   ██║██║██╔══██╗██╔════╝██╔══██╗██╔══██╗██╔════╝████╗  ██║██╔══██╗\n  ██║   ██║██║██████╔╝█████╗  ███████║██████╔╝█████╗  ██╔██╗ ██║███████║\n  ╚██╗ ██╔╝██║██╔══██╗██╔══╝  ██╔══██║██╔══██╗██╔══╝  ██║╚██╗██║██╔══██║\n   ╚████╔╝ ██║██████╔╝███████╗██║  ██║██║  ██║███████╗██║ ╚████║██║  ██║\n    ╚═══╝  ╚═╝╚═════╝ ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝\n                              CODE AI Assistant\n\n✓ Connected to VibeArena model\n✓ Workspace loaded\n\nDescribe what you want to implement in natural language, and I'll write the code for you.\nType 'exit' to exit AI mode.\n",
+      "notAvailable": "Error: 'code' command is only available in Vibe or Hybrid mode.\nCurrent mode is Traditional - please write code manually.",
+      "exited": "Exited VibeArena Code. Returned to normal terminal mode.",
+      "prompt": "Continue typing, or type 'exit' to quit",
+      "aiThinking": "🤔 Analyzing your request...",
+      "aiAction1": "📝 I'll help you implement this. Modifying solution.py:",
+      "aiAction2": "🔧 Got it, let me optimize this code:",
+      "aiAction3": "💡 Great question! Let me explain the approach:",
+      "aiExplanation1": "✅ Code written to solution.py. This DP solution has O(n) time complexity.",
+      "aiExplanation2": "✅ Optimization complete! The new code is cleaner and more efficient.",
+      "aiExplanation3": "You could try using a sliding window or two-pointer approach. Want me to implement it?"
+    }
+  },
+  "resources": {
+    "title": "Resource Limits",
+    "developmentPhase": "Development Phase",
+    "evaluationPhase": "Evaluation Phase",
+    "gpuHours": "GPU Hours",
+    "gpuType": "GPU Type",
+    "devTokenPool": "Token Pool",
+    "devTokenPoolHint": "Shared between AI coding & testing",
+    "evalPhaseHint": "Resource limits when judging submissions",
+    "evalTokens": "Evaluation Tokens",
+    "evalMaxTokens": "Max Tokens/Case",
+    "evalTotalTokens": "Total Eval Tokens",
+    "evalTimeout": "Timeout",
+    "evalMemory": "Memory Limit",
+    "maxTokensPerCase": "Max Tokens per Case",
+    "timeout": "Timeout",
+    "memory": "Memory Limit",
+    "apiProvider": "API Provider",
+    "availableModels": "Available Models",
+    "tokenMultiplier": "Token Rate",
+    "tokenConversionHint": "Different models consume pool tokens at different rates",
+    "multiplierSuffix": "x",
+    "modelTier": {
+      "lite": "Lite",
+      "standard": "Standard",
+      "advanced": "Advanced",
+      "flagship": "Flagship"
+    },
+    "rateLimit": "Rate Limit (req/min)",
+    "requestsPerMin": "req/min",
+    "hours": "hours",
+    "tokens": "Tokens",
+    "seconds": "seconds",
+    "noLimit": "Unlimited",
+    "none": "None",
+    "usage": "Usage",
+    "remaining": "Remaining",
+    "used": "Used"
+  },
+  "problem": {
+    "problem": "Problem",
+    "problems": "Problems",
+    "problemName": "Problem Name",
+    "notFound": "Problem not found",
+    "statement": "Problem Statement",
+    "resources": "Resources",
+    "mySubmissions": "My Submissions",
+    "background": "Background",
+    "description": "Description",
+    "inputFormat": "Input Format",
+    "outputFormat": "Output Format",
+    "constraints": "Constraints",
+    "scoring": "Scoring",
+    "examples": "Examples",
+    "example": "Example",
+    "input": "Input",
+    "output": "Output",
+    "explanation": "Explanation",
+    "submissionFormat": "Submission Format",
+    "notes": "Notes",
+    "hints": "Hints",
+    "quickActions": "Quick Actions",
+    "solve": "Solve Problem",
+    "contestInfo": "Contest Info",
+    "downloadResources": "Download Resources",
+    "noSubmissionsYet": "You haven't submitted to this problem yet",
+    "startSolving": "Start Solving",
+    "timeLimit": "Time Limit",
+    "memoryLimit": "Memory Limit",
+    "points": "pts"
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "rank": "Rank",
+    "user": "User",
+    "score": "Score",
+    "submissions": "Submissions",
+    "lastSubmission": "Last Submission",
+    "noData": "No leaderboard data available"
+  },
+  "submissions": {
+    "title": "Submission History",
+    "id": "Submission ID",
+    "status": "Status",
+    "score": "Score",
+    "language": "Language",
+    "time": "Submission Time",
+    "runtime": "Runtime",
+    "memory": "Memory Usage",
+    "noSubmissions": "No submissions yet",
+    "statusTypes": {
+      "accepted": "Accepted",
+      "wrongAnswer": "Wrong Answer",
+      "timeLimitExceeded": "Time Limit Exceeded",
+      "memoryLimitExceeded": "Memory Limit Exceeded",
+      "runtimeError": "Runtime Error",
+      "compileError": "Compile Error",
+      "pending": "Pending",
+      "running": "Running"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "Admin Console",
+      "subtitle": "Manage competitions and users",
+      "totalUsers": "Total Users",
+      "totalContests": "Total Contests",
+      "activeContests": "Active Contests",
+      "totalSubmissions": "Total Submissions"
+    },
+    "contests": {
+      "title": "Contest Management",
+      "create": "Create Contest",
+      "edit": "Edit",
+      "delete": "Delete",
+      "view": "View"
+    },
+    "users": {
+      "title": "User Management",
+      "username": "Username",
+      "email": "Email",
+      "role": "Role",
+      "status": "Status",
+      "createdAt": "Created At"
+    }
+  },
+  "createContest": {
+    "title": "Create Contest",
+    "steps": {
+      "basic": "Basic Info",
+      "resources": "Resources",
+      "data": "Data",
+      "problem": "Problem Setup",
+      "ai": "AI Configuration",
+      "review": "Review & Create"
+    },
+    "basic": {
+      "title": "Contest Title",
+      "titlePlaceholder": "Enter contest title",
+      "description": "Contest Description",
+      "descriptionPlaceholder": "Enter contest description",
+      "mode": "Competition Mode",
+      "category": "Competition Category",
+      "difficulty": "Difficulty Level",
+      "startTime": "Start Time",
+      "endTime": "End Time"
+    },
+    "resources": {
+      "cpu": "CPU Configuration",
+      "memory": "Memory Configuration",
+      "timeout": "Timeout",
+      "gpu": "GPU Configuration",
+      "gpuEnabled": "Enable GPU"
+    },
+    "data": {
+      "title": "Data Configuration",
+      "description": "Upload test data, evaluation scripts, and other resources for your contest.",
+      "sampleIO": "Sample Input/Output",
+      "sampleInputs": "Sample Inputs",
+      "sampleOutputs": "Sample Outputs",
+      "testData": "Test Data",
+      "testInputs": "Test Inputs",
+      "testOutputs": "Test Outputs",
+      "hidden": "hidden from participants",
+      "checker": "Custom Checker",
+      "uploadFiles": "Click to upload files",
+      "uploadChecker": "Upload checker script (.cpp/.py/.java)",
+      "heuristicInputs": "Test Inputs",
+      "evaluator": "Evaluation Script",
+      "uploadEvaluator": "Upload evaluator script (.cpp/.py/.java)",
+      "evaluatorHint": "Script should validate solution legality and calculate score",
+      "visualizer": "Visualizer",
+      "uploadVisualizer": "Upload visualizer (optional)",
+      "trainingData": "Training Data",
+      "validationData": "Validation Data",
+      "withLabels": "with labels",
+      "validationFeatures": "Features",
+      "validationLabels": "Labels",
+      "uploadLabels": "Upload labels file",
+      "scoringScript": "Scoring Script",
+      "uploadScoring": "Upload scoring script (.py)",
+      "scoringHint": "Python script with score(y_true, y_pred) function",
+      "sampleSubmission": "Sample Submission",
+      "uploadSample": "Upload sample submission (.csv)",
+      "starterCode": "Starter Code Templates",
+      "uploadStarter": "Upload starter code files",
+      "optional": "optional",
+      "defaultChecker": "Default (exact match)",
+      "required": "Required",
+      "notUploaded": "Not uploaded"
+    },
+    "problem": {
+      "statement": "Problem Statement",
+      "statementPlaceholder": "Enter the complete problem statement...",
+      "inputFormat": "Input Format",
+      "outputFormat": "Output Format",
+      "constraints": "Constraints",
+      "sampleInput": "Sample Input",
+      "sampleOutput": "Sample Output"
+    },
+    "ai": {
+      "enableAi": "Enable AI Assistance",
+      "selectModels": "Select Available Models",
+      "modelLimit": "Model Usage Limit"
+    },
+    "review": {
+      "title": "Review Contest Information",
+      "createButton": "Create Contest"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 VibeArena. All rights reserved.",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "contact": "Contact Us"
+  },
+  "contests": {
+    "tsp-challenge": {
+      "title": "TSP Optimization Challenge",
+      "description": "Tackle the classic Traveling Salesman Problem! Given a set of cities and distances, find the shortest possible route that visits each city exactly once and returns to the starting city. Use AI-assisted heuristic approaches to compete for the best solution.",
+      "prize": "$1,000 Grand Prize + GPU Credits",
+      "rules": ["AI assistance is encouraged — use VibeArena Code to help design and optimize your algorithm", "Multiple submissions allowed, best score counts", "Relative scoring: your distance vs. best known distance", "All solutions must complete within the time limit", "Token usage is tracked and factored into final ranking tiebreakers"],
+      "problems": {
+        "p1": {
+          "title": "Traveling Salesman Problem",
+          "description": "Given N cities with their 2D coordinates, find the shortest Hamiltonian cycle — a route that visits every city exactly once and returns to the starting city. Your goal is to minimize the total Euclidean distance of the tour.",
+          "inputFormat": "First line: integer N (number of cities, 1-indexed)\nFollowing N lines: city_id x_coord y_coord (floating-point coordinates)",
+          "outputFormat": "A single line with N space-separated city IDs representing the order of visit. The tour implicitly returns to the first city.",
+          "constraints": ["10 ≤ N ≤ 10,000", "Coordinates: 0 ≤ x, y ≤ 1,000,000", "All city IDs must appear exactly once", "Time limit: 60 seconds per test case", "Memory limit: 1024 MB"],
+          "hints": ["Start with a greedy nearest-neighbor tour as your baseline", "Use 2-opt local search to improve the tour iteratively", "Consider simulated annealing or Lin-Kernighan heuristic for near-optimal results", "For large instances, try divide-and-conquer approaches", "Visualize your tour to spot obvious crossing edges"]
+        }
+      }
+    },
+    "blackbox-optimization": {
+      "title": "Black-Box Optimization Challenge",
+      "description": "Optimize an unknown objective function without access to its formula or gradients! You can only query the function and observe outputs. Design smart sampling and optimization strategies to find the global minimum with limited evaluations.",
+      "prize": "$800 + Cloud Computing Credits",
+      "rules": ["AI assistance is encouraged — let AI help you implement sophisticated optimization strategies", "Multiple submissions allowed, best score counts", "Scoring: relative ranking based on the best function value found", "Query budget is strictly enforced — exceeding it results in disqualification", "Token usage is tracked; efficient use of AI resources improves your tiebreaker rank"],
+      "problems": {
+        "p1": {
+          "title": "Black-Box Function Minimization",
+          "description": "You are given a black-box function f: R^d → R. You cannot see the function's formula, derivatives, or internal structure. Your only interaction is to submit query points x ∈ R^d and receive the function value f(x). Your goal is to find the point x* that minimizes f(x) using as few queries as possible.",
+          "inputFormat": "First line: two integers d (dimension) and B (budget — maximum number of queries allowed)\nSecond line: d pairs of floats lo_i hi_i defining the search bounds for each dimension [lo_i, hi_i]\nThe black-box function is accessed via the provided evaluate API.",
+          "outputFormat": "Your best found point: d space-separated floating-point values representing x*\nThe system will evaluate f(x*) and rank solutions by the achieved minimum value.",
+          "constraints": ["2 ≤ d ≤ 20 (dimensionality)", "50 ≤ B ≤ 10,000 (query budget)", "Search bounds: -100 ≤ lo_i < hi_i ≤ 100", "Function may be multimodal, noisy, or have plateaus", "Each query costs 1 unit from your budget", "Time limit: 120 seconds per test case", "Memory limit: 2048 MB"],
+          "hints": ["Bayesian Optimization (e.g., Gaussian Processes + Expected Improvement) is very effective for low-dimensional problems", "For higher dimensions, consider CMA-ES (Covariance Matrix Adaptation Evolution Strategy)", "Start with Latin Hypercube Sampling for initial exploration", "Balance exploration (searching new regions) vs exploitation (refining known good regions)", "Consider using surrogate models to reduce the number of expensive function evaluations"]
+        }
+      }
+    }
+  },
+  "mock": {
+    "badge": "Demo Mode",
+    "demoMode": "Demo",
+    "admin": "Admin",
+    "contestant": "Contestant",
+    "title": "Demo Mode",
+    "description": "Explore VibeArena features without signing up",
+    "switchRole": "Switch Role",
+    "adminRole": "Administrator",
+    "adminDesc": "Manage contests and users",
+    "contestantRole": "Contestant",
+    "contestantDesc": "Participate in competitions",
+    "quickLinks": "Quick Links",
+    "goToAdmin": "Admin Console",
+    "goToContests": "Browse Contests",
+    "exitDemo": "Exit Demo",
+    "hero": {
+      "title": "Experience the",
+      "highlight": "Fairest AI Competition Platform",
+      "description": "See how VibeArena ensures equal resources for all contestants. No pay-to-win, just pure coding skills. Try both admin and contestant roles.",
+      "startDemo": "Explore as Contestant",
+      "tagline": "Zero Pay-to-Win Demo"
+    },
+    "cards": {
+      "admin": {
+        "title": "Host Competitions",
+        "description": "See how easy it is to create fair AI coding contests",
+        "createContest": "Set GPU & token limits",
+        "manageUsers": "Configure AI models",
+        "viewStats": "Track resource usage"
+      },
+      "contestant": {
+        "title": "Compete Fairly",
+        "description": "Experience the level playing field",
+        "browseContests": "Same resources as everyone",
+        "solveProblems": "AI tools with token tracking",
+        "submitCode": "Efficiency-aware scoring"
+      }
+    },
+    "features": {
+      "admin": "Fair Competition Setup",
+      "adminDesc": "Equal resources for all",
+      "contestant": "Level Playing Field",
+      "contestantDesc": "No premium advantages",
+      "ide": "Secure Sandbox",
+      "ideDesc": "Isolated environment",
+      "vibe": "Claude Code AI",
+      "vibeDesc": "Built-in token tracking"
+    },
+    "highlights": {
+      "title": "What Makes Us Different",
+      "fairness": {
+        "title": "Guaranteed Fairness",
+        "description": "Every contestant gets identical GPU hours and token quotas. Period."
+      },
+      "scoring": {
+        "title": "Resource-Aware Scoring",
+        "description": "Token consumption affects your score. Efficient prompts win."
+      },
+      "transparency": {
+        "title": "Full Transparency",
+        "description": "Real-time tracking of all resource usage with detailed analytics."
+      }
+    },
+    "notice": "This is a demo environment. Experience our fair competition system without signing up."
+  }
+}

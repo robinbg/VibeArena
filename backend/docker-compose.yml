@@ -1,0 +1,31 @@
+version: "3.9"
+
+services:
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "no", "--save", ""]
+    ports:
+      - "6379:6379"
+
+  api:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      DATABASE_URL: sqlite:////data/vibearena.db
+      # The judge runs by talking to the *host* docker daemon over the socket.
+      SANDBOX_USE_CLI: "false"
+    depends_on:
+      - redis
+    ports:
+      - "8000:8000"
+    volumes:
+      - api-data:/data
+      # Required so /api can spawn sandbox containers. Use rootless docker
+      # or a privileged sub-daemon in production for extra safety.
+      - /var/run/docker.sock:/var/run/docker.sock
+
+volumes:
+  api-data:

@@ -1,0 +1,675 @@
+{
+  "common": {
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出登录",
+    "submit": "提交",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "view": "查看",
+    "back": "返回",
+    "next": "下一步",
+    "previous": "上一步",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "confirm": "确认",
+    "close": "关闭",
+    "search": "搜索",
+    "filter": "筛选",
+    "all": "全部",
+    "none": "无",
+    "yes": "是",
+    "no": "否",
+    "or": "或",
+    "and": "和",
+    "status": "状态",
+    "action": "操作",
+    "time": "时间",
+    "score": "分数",
+    "rank": "排名",
+    "language": "语言",
+    "download": "下载"
+  },
+  "nav": {
+    "home": "首页",
+    "contests": "竞赛",
+    "about": "关于",
+    "admin": "管理控制台",
+    "createContest": "创建竞赛",
+    "profile": "个人资料",
+    "settings": "设置"
+  },
+  "home": {
+    "hero": {
+      "title": "VibeArena",
+      "subtitle": "公平的 AI 编程竞赛平台",
+      "description": "拼的是实力，不是钱包。资源平等，竞争公平，纯粹的编程较量。",
+      "tagline": "拒绝氪金，只拼实力",
+      "startNow": "开始竞赛",
+      "learnMore": "了解更多",
+      "tryDemo": "体验演示",
+      "forOrganizers": "办赛合作"
+    },
+    "advantages": {
+      "title": "为什么选择 VibeArena？",
+      "subtitle": "全球首个真正公平的 AI 编程竞赛平台",
+      "fairPlay": {
+        "title": "绝对公平的竞赛环境",
+        "description": "每位选手在安全沙盒中获得完全相同的 GPU 时长和 Token 配额。没有付费特权，没有氪金通道——只有纯粹的编程实力。",
+        "highlight": "零氪金"
+      },
+      "resourceScoring": {
+        "title": "资源消耗纳入评分",
+        "description": "Token 消耗量计入最终得分。写出高效的提示词，合理使用 AI，在有限资源下最大化表现才能登顶榜首。",
+        "highlight": "效率制胜"
+      },
+      "claudeCode": {
+        "title": "内置 Claude Code AI",
+        "description": "我们定制的 AI 编程助手自动追踪每一个 Token 的使用。你只需专注于解决问题，资源统计交给我们。",
+        "highlight": "集成透明"
+      },
+      "vibeCoding": {
+        "title": "拥抱 Vibe Coding 时代",
+        "description": "传统模式、Vibe 模式或混合模式。无论你选择手写代码还是与 AI 协作，我们都为你准备好了舞台。",
+        "highlight": "编程的未来"
+      }
+    },
+    "modes": {
+      "title": "三大竞赛模式",
+      "subtitle": "从经典算法到 AI 开发——选择你的战斗风格",
+      "traditional": {
+        "name": "传统模式",
+        "description": "纯手写代码，零 AI 辅助。献给相信代码艺术的纯粹主义者。",
+        "features": ["100% 人工代码", "经典 OJ 体验", "算法功底"]
+      },
+      "vibe": {
+        "name": "Vibe 模式",
+        "description": "让 AI 成为你的结对程序员。描述你的想法，让 AI 实现。未来已来。",
+        "features": ["AI 优先开发", "自然语言编程", "Token 效率制胜"]
+      },
+      "hybrid": {
+        "name": "混合模式",
+        "description": "两全其美。核心逻辑自己写，样板代码交给 AI。策略性的灵活选择。",
+        "features": ["灵活策略", "战略性 AI 使用", "技能 + 效率"]
+      }
+    },
+    "categories": {
+      "title": "竞赛类别",
+      "subtitle": "从算法到机器学习——找到你的竞争优势",
+      "algorithm": {
+        "name": "算法竞赛",
+        "description": "测试数据结构、动态规划和计算思维的经典问题"
+      },
+      "heuristic": {
+        "name": "优化挑战",
+        "description": "NP 难问题，近似解和巧妙启发式算法决胜负"
+      },
+      "dataScience": {
+        "name": "数据科学",
+        "description": "机器学习模型训练、特征工程和预测分析竞赛"
+      }
+    },
+    "features": {
+      "title": "平台功能",
+      "subtitle": "为选手、办赛方和赞助商打造",
+      "sandbox": {
+        "name": "安全沙盒",
+        "description": "隔离环境，严格资源限制——所有人遵守相同规则"
+      },
+      "realtime": {
+        "name": "实时榜单",
+        "description": "观看排名随着评测实时更新"
+      },
+      "leaderboard": {
+        "name": "全球排名",
+        "description": "与全球开发者竞争，打造你的竞赛履历"
+      },
+      "ai": {
+        "name": "集成 AI 工具",
+        "description": "Claude Code AI 助手，自动追踪 Token 使用和分析"
+      },
+      "tokenTracking": {
+        "name": "Token 分析",
+        "description": "实时追踪 GPU 和 Token 使用量，详细消耗报告"
+      },
+      "fairness": {
+        "name": "公平保障",
+        "description": "密码学验证确保没有选手获得不公平的资源优势"
+      }
+    },
+    "forOrganizers": {
+      "title": "面向办赛方",
+      "subtitle": "零基础设施负担，举办世界级 AI 编程竞赛",
+      "features": {
+        "setup": {
+          "title": "一键创建",
+          "description": "几分钟内启动竞赛。定义题目，设置资源限制，即刻上线。"
+        },
+        "customize": {
+          "title": "完全可定制",
+          "description": "配置 GPU 类型、Token 预算、评分权重和可用 AI 模型。"
+        },
+        "analytics": {
+          "title": "丰富数据分析",
+          "description": "实时追踪参与度、提交模式和资源使用情况。"
+        },
+        "branding": {
+          "title": "白标支持",
+          "description": "自定义品牌和专属竞赛页面。"
+        }
+      },
+      "cta": "开始办赛"
+    },
+    "forSponsors": {
+      "title": "面向赞助商",
+      "subtitle": "连接顶尖 AI 原生开发者，展示你的品牌",
+      "features": {
+        "visibility": {
+          "title": "顶级曝光",
+          "description": "竞赛期间品牌高频露出，触达高活跃度的开发者群体。"
+        },
+        "talent": {
+          "title": "人才管道",
+          "description": "识别并招募在 AI 辅助开发中表现卓越的顶尖选手。"
+        },
+        "community": {
+          "title": "社区影响力",
+          "description": "支持编程的未来，在开发者社区建立品牌好感度。"
+        }
+      },
+      "cta": "成为赞助商"
+    },
+    "stats": {
+      "users": "开发者",
+      "contests": "竞赛",
+      "submissions": "提交",
+      "countries": "国家",
+      "fairness": "100% 公平"
+    },
+    "cta": {
+      "title": "准备好证明你的实力了吗？",
+      "description": "加入最公平的 AI 编程竞赛平台。不用氪金，只拼实力。",
+      "button": "免费注册",
+      "secondary": "浏览竞赛"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "登录",
+      "subtitle": "欢迎回到 VibeArena",
+      "email": "邮箱",
+      "password": "密码",
+      "rememberMe": "记住我",
+      "forgotPassword": "忘记密码？",
+      "noAccount": "还没有账户？",
+      "signUp": "立即注册",
+      "demoAccounts": "演示账户",
+      "adminAccount": "管理员",
+      "userAccount": "普通用户"
+    },
+    "register": {
+      "title": "注册",
+      "subtitle": "创建你的 VibeArena 账户",
+      "username": "用户名",
+      "email": "邮箱",
+      "password": "密码",
+      "confirmPassword": "确认密码",
+      "agreeTerms": "我同意服务条款和隐私政策",
+      "hasAccount": "已有账户？",
+      "signIn": "立即登录",
+      "passwordStrength": "密码强度",
+      "weak": "弱",
+      "medium": "中",
+      "strong": "强"
+    },
+    "verifying": "正在验证邮箱...",
+    "pleaseWait": "请稍候，我们正在验证您的邮箱地址。",
+    "verificationSuccess": "邮箱验证成功！",
+    "verificationFailed": "验证失败",
+    "emailVerified": "您的邮箱已成功验证，现在可以登录了。",
+    "redirecting": "正在跳转到首页...",
+    "backToLogin": "返回登录",
+    "emailVerificationRequired": "请验证您的邮箱",
+    "emailVerificationSent": "我们已向您的邮箱发送了验证邮件，请查收并点击验证链接。",
+    "resendVerification": "重新发送验证邮件",
+    "resendSuccess": "验证邮件已发送！请查收您的邮箱。",
+    "usernameRequired": "请输入用户名",
+    "usernameTaken": "该用户名已被使用",
+    "emailRequired": "请输入邮箱",
+    "emailInvalid": "请输入有效的邮箱地址",
+    "passwordRequired": "请输入密码",
+    "passwordTooShort": "密码长度至少为 8 个字符",
+    "passwordMismatch": "两次输入的密码不一致",
+    "loginFailed": "邮箱或密码错误",
+    "registerFailed": "注册失败，请重试。",
+    "forgotPasswordTitle": "重置密码",
+    "forgotPasswordDesc": "输入您的邮箱，我们将发送重置链接。",
+    "resetPasswordSent": "密码重置邮件已发送！请查收您的邮箱。"
+  },
+  "contest": {
+    "list": {
+      "title": "竞赛列表",
+      "subtitle": "浏览所有可用的竞赛",
+      "filterByMode": "按模式筛选",
+      "filterByCategory": "按类别筛选",
+      "filterByStatus": "按状态筛选",
+      "noContests": "没有找到符合条件的竞赛",
+      "searchPlaceholder": "搜索竞赛..."
+    },
+    "status": {
+      "upcoming": "即将开始",
+      "active": "进行中",
+      "ended": "已结束"
+    },
+    "mode": {
+      "traditional": "传统模式",
+      "vibe": "Vibe 模式",
+      "hybrid": "混合模式"
+    },
+    "category": {
+      "algorithm": "算法",
+      "heuristic": "启发式",
+      "dataScience": "数据科学"
+    },
+    "detail": {
+      "description": "题目描述",
+      "resources": "资源配置",
+      "aiModels": "可用 AI 模型",
+      "startTime": "开始时间",
+      "endTime": "结束时间",
+      "duration": "持续时间",
+      "participants": "参与人数",
+      "difficulty": "难度",
+      "enterContest": "进入竞赛",
+      "registerContest": "报名参赛",
+      "viewLeaderboard": "查看排行榜",
+      "viewSubmissions": "查看提交",
+      "rules": "比赛规则"
+    },
+    "difficulty": {
+      "easy": "简单",
+      "medium": "中等",
+      "hard": "困难"
+    },
+    "resources": {
+      "cpu": "CPU",
+      "memory": "内存",
+      "timeout": "超时时间",
+      "gpu": "GPU"
+    }
+  },
+  "ide": {
+    "title": "沙盒 IDE",
+    "files": "文件",
+    "editor": "编辑器",
+    "terminal": "终端",
+    "aiAssistant": "AI 助手",
+    "run": "运行",
+    "submit": "提交",
+    "reset": "重置",
+    "settings": "设置",
+    "selectLanguage": "选择语言",
+    "readOnly": "只读",
+    "noFileSelected": "请选择一个文件",
+    "terminalWelcome": "欢迎使用 VibeArena 终端。输入 'help' 查看可用命令。",
+    "terminalHelp": {
+      "title": "可用命令:",
+      "run": "运行代码",
+      "test": "运行测试",
+      "submit": "提交解决方案",
+      "clear": "清空终端",
+      "help": "显示帮助信息"
+    },
+    "aiChat": {
+      "placeholder": "向 AI 助手提问...",
+      "send": "发送",
+      "thinking": "AI 正在思考...",
+      "disabled": "AI 助手在传统模式中不可用"
+    },
+    "vibeMode": {
+      "title": "Vibe 模式已启用",
+      "description": "在 Vibe 模式中，你只能通过 AI 助手来编写和修改代码。用自然语言描述你想要实现的功能，让 AI 帮你生成代码。",
+      "openAI": "打开 AI 助手",
+      "readOnlyHint": "Vibe 模式 · 在终端输入 code 启动 AI"
+    },
+    "viewFullProblem": "查看完整题目",
+    "sandbox": {
+      "pasteBlocked": "⚠️ Vibe 模式下禁止粘贴代码。请使用 AI 助手来编写代码。",
+      "dropBlocked": "⚠️ 沙盒环境禁止拖放文件。",
+      "uploadBlocked": "沙盒环境禁止上传文件。请使用 AI 助手来生成代码。"
+    },
+    "codeCommand": {
+      "help": "启动 VibeArena Code AI 助手",
+      "launching": "正在启动 VibeArena Code...\n\n  ██╗   ██╗██╗██████╗ ███████╗ █████╗ ██████╗ ███████╗███╗   ██╗ █████╗ \n  ██║   ██║██║██╔══██╗██╔════╝██╔══██╗██╔══██╗██╔════╝████╗  ██║██╔══██╗\n  ██║   ██║██║██████╔╝█████╗  ███████║██████╔╝█████╗  ██╔██╗ ██║███████║\n  ╚██╗ ██╔╝██║██╔══██╗██╔══╝  ██╔══██║██╔══██╗██╔══╝  ██║╚██╗██║██╔══██║\n   ╚████╔╝ ██║██████╔╝███████╗██║  ██║██║  ██║███████╗██║ ╚████║██║  ██║\n    ╚═══╝  ╚═╝╚═════╝ ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝\n                              CODE AI 助手\n\n✓ 已连接到 VibeArena 模型\n✓ 工作区已加载\n\n用自然语言描述你想要实现的功能，我会帮你编写代码。\n输入 'exit' 退出 AI 模式。\n",
+      "notAvailable": "错误: code 命令仅在 Vibe 或混合模式中可用。\n当前为传统模式，请手动编写代码。",
+      "exited": "已退出 VibeArena Code。返回普通终端模式。",
+      "prompt": "继续输入指令，或输入 'exit' 退出",
+      "aiThinking": "🤔 正在分析你的需求...",
+      "aiAction1": "📝 我来帮你实现这个功能。我会修改 solution.py 文件：",
+      "aiAction2": "🔧 我理解了，让我优化这段代码：",
+      "aiAction3": "💡 这是一个好问题！让我给你解释一下思路：",
+      "aiExplanation1": "✅ 代码已写入 solution.py。这个动态规划解法的时间复杂度是 O(n)。",
+      "aiExplanation2": "✅ 优化完成！新的代码更加简洁高效。",
+      "aiExplanation3": "你可以尝试使用滑动窗口或双指针来解决这个问题。需要我帮你实现吗？"
+    }
+  },
+  "resources": {
+    "title": "资源限制",
+    "developmentPhase": "开发阶段",
+    "evaluationPhase": "评测阶段",
+    "gpuHours": "GPU 时长",
+    "gpuType": "GPU 类型",
+    "devTokenPool": "Token 池",
+    "devTokenPoolHint": "AI 编码与测试共用",
+    "evalPhaseHint": "评测提交时的资源限制",
+    "evalTokens": "评测 Token",
+    "evalMaxTokens": "单用例上限",
+    "evalTotalTokens": "评测总 Token",
+    "evalTimeout": "超时时间",
+    "evalMemory": "内存限制",
+    "maxTokensPerCase": "单用例 Token 上限",
+    "timeout": "超时时间",
+    "memory": "内存限制",
+    "apiProvider": "API 提供商",
+    "availableModels": "可用模型",
+    "tokenMultiplier": "消耗倍率",
+    "tokenConversionHint": "不同模型消耗池内 Token 的速率不同",
+    "multiplierSuffix": "x",
+    "modelTier": {
+      "lite": "轻量",
+      "standard": "标准",
+      "advanced": "高级",
+      "flagship": "旗舰"
+    },
+    "rateLimit": "速率限制 (请求/分钟)",
+    "requestsPerMin": "请求/分钟",
+    "hours": "小时",
+    "tokens": "Tokens",
+    "seconds": "秒",
+    "noLimit": "无限制",
+    "none": "无",
+    "usage": "使用情况",
+    "remaining": "剩余",
+    "used": "已使用"
+  },
+  "problem": {
+    "problem": "题目",
+    "problems": "题目列表",
+    "problemName": "题目名称",
+    "notFound": "题目未找到",
+    "statement": "题目描述",
+    "resources": "数据资源",
+    "mySubmissions": "我的提交",
+    "background": "背景介绍",
+    "description": "问题描述",
+    "inputFormat": "输入格式",
+    "outputFormat": "输出格式",
+    "constraints": "约束条件",
+    "scoring": "评分规则",
+    "examples": "样例",
+    "example": "样例",
+    "input": "输入",
+    "output": "输出",
+    "explanation": "说明",
+    "submissionFormat": "提交格式",
+    "notes": "注意事项",
+    "hints": "提示",
+    "quickActions": "快捷操作",
+    "solve": "开始做题",
+    "contestInfo": "竞赛信息",
+    "downloadResources": "下载资源",
+    "noSubmissionsYet": "你还没有提交过这道题目",
+    "startSolving": "开始解题",
+    "timeLimit": "时间限制",
+    "memoryLimit": "内存限制",
+    "points": "分"
+  },
+  "leaderboard": {
+    "title": "排行榜",
+    "rank": "排名",
+    "user": "用户",
+    "score": "分数",
+    "submissions": "提交次数",
+    "lastSubmission": "最后提交",
+    "noData": "暂无排行数据"
+  },
+  "submissions": {
+    "title": "提交历史",
+    "id": "提交 ID",
+    "status": "状态",
+    "score": "分数",
+    "language": "语言",
+    "time": "提交时间",
+    "runtime": "运行时间",
+    "memory": "内存使用",
+    "noSubmissions": "暂无提交记录",
+    "statusTypes": {
+      "accepted": "通过",
+      "wrongAnswer": "答案错误",
+      "timeLimitExceeded": "超时",
+      "memoryLimitExceeded": "内存超限",
+      "runtimeError": "运行错误",
+      "compileError": "编译错误",
+      "pending": "等待中",
+      "running": "运行中"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "管理控制台",
+      "subtitle": "管理竞赛和用户",
+      "totalUsers": "总用户数",
+      "totalContests": "总竞赛数",
+      "activeContests": "进行中竞赛",
+      "totalSubmissions": "总提交数"
+    },
+    "contests": {
+      "title": "竞赛管理",
+      "create": "创建竞赛",
+      "edit": "编辑",
+      "delete": "删除",
+      "view": "查看"
+    },
+    "users": {
+      "title": "用户管理",
+      "username": "用户名",
+      "email": "邮箱",
+      "role": "角色",
+      "status": "状态",
+      "createdAt": "注册时间"
+    }
+  },
+  "createContest": {
+    "title": "创建竞赛",
+    "steps": {
+      "basic": "基本信息",
+      "resources": "资源配置",
+      "data": "数据配置",
+      "problem": "题目设置",
+      "ai": "AI 配置",
+      "review": "确认创建"
+    },
+    "basic": {
+      "title": "竞赛标题",
+      "titlePlaceholder": "输入竞赛标题",
+      "description": "竞赛描述",
+      "descriptionPlaceholder": "输入竞赛描述",
+      "mode": "竞赛模式",
+      "category": "竞赛类别",
+      "difficulty": "难度级别",
+      "startTime": "开始时间",
+      "endTime": "结束时间"
+    },
+    "resources": {
+      "cpu": "CPU 配置",
+      "memory": "内存配置",
+      "timeout": "超时时间",
+      "gpu": "GPU 配置",
+      "gpuEnabled": "启用 GPU"
+    },
+    "data": {
+      "title": "数据配置",
+      "description": "上传测试数据、评测脚本和竞赛所需的其他资源。",
+      "sampleIO": "样例输入/输出",
+      "sampleInputs": "样例输入",
+      "sampleOutputs": "样例输出",
+      "testData": "测试数据",
+      "testInputs": "测试输入",
+      "testOutputs": "测试输出",
+      "hidden": "对选手隐藏",
+      "checker": "自定义检查器",
+      "uploadFiles": "点击上传文件",
+      "uploadChecker": "上传检查器脚本 (.cpp/.py/.java)",
+      "heuristicInputs": "测试输入",
+      "evaluator": "评测脚本",
+      "uploadEvaluator": "上传评测脚本 (.cpp/.py/.java)",
+      "evaluatorHint": "脚本应验证解答合法性并计算得分",
+      "visualizer": "可视化工具",
+      "uploadVisualizer": "上传可视化工具（可选）",
+      "trainingData": "训练数据",
+      "validationData": "验证数据",
+      "withLabels": "含标签",
+      "validationFeatures": "特征数据",
+      "validationLabels": "标签数据",
+      "uploadLabels": "上传标签文件",
+      "scoringScript": "评分脚本",
+      "uploadScoring": "上传评分脚本 (.py)",
+      "scoringHint": "Python 脚本需包含 score(y_true, y_pred) 函数",
+      "sampleSubmission": "示例提交",
+      "uploadSample": "上传示例提交文件 (.csv)",
+      "starterCode": "起始代码模板",
+      "uploadStarter": "上传起始代码文件",
+      "optional": "可选",
+      "defaultChecker": "默认（精确匹配）",
+      "required": "必需",
+      "notUploaded": "未上传"
+    },
+    "problem": {
+      "statement": "题目描述",
+      "statementPlaceholder": "输入完整的题目描述...",
+      "inputFormat": "输入格式",
+      "outputFormat": "输出格式",
+      "constraints": "约束条件",
+      "sampleInput": "样例输入",
+      "sampleOutput": "样例输出"
+    },
+    "ai": {
+      "enableAi": "启用 AI 辅助",
+      "selectModels": "选择可用模型",
+      "modelLimit": "模型使用限制"
+    },
+    "review": {
+      "title": "确认竞赛信息",
+      "createButton": "创建竞赛"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 VibeArena. 保留所有权利。",
+    "terms": "服务条款",
+    "privacy": "隐私政策",
+    "contact": "联系我们"
+  },
+  "contests": {
+    "tsp-challenge": {
+      "title": "TSP 优化挑战赛",
+      "description": "挑战经典的旅行商问题！给定一组城市和距离，找到访问每个城市恰好一次并返回起点的最短路线。使用 AI 辅助的启发式方法来竞争最优解。",
+      "prize": "$1,000 大奖 + GPU 算力额度",
+      "rules": ["鼓励使用 AI 辅助 — 使用 VibeArena Code 帮助设计和优化算法", "允许多次提交，取最优成绩", "相对评分：你的距离 vs 最优距离", "所有解答必须在时限内完成", "Token 使用量将被追踪并纳入排名平局裁决"],
+      "problems": {
+        "p1": {
+          "title": "旅行商问题",
+          "description": "给定 N 个城市的二维坐标，找到最短的哈密顿回路——一条访问每个城市恰好一次并返回起点的路线。目标是最小化路线的总欧几里得距离。",
+          "inputFormat": "第一行：整数 N（城市数量，从 1 开始编号）\n接下来 N 行：city_id x_coord y_coord（浮点坐标）",
+          "outputFormat": "一行 N 个空格分隔的城市编号，表示访问顺序。路线隐式返回第一个城市。",
+          "constraints": ["10 ≤ N ≤ 10,000", "坐标范围: 0 ≤ x, y ≤ 1,000,000", "所有城市编号必须恰好出现一次", "时间限制: 每个测试用例 60 秒", "内存限制: 1024 MB"],
+          "hints": ["从贪心最近邻算法开始作为基线", "使用 2-opt 局部搜索迭代改进路线", "考虑模拟退火或 Lin-Kernighan 启发式求解近最优解", "对于大规模实例，尝试分治方法", "可视化路线以发现明显的交叉边"]
+        }
+      }
+    },
+    "blackbox-optimization": {
+      "title": "黑盒优化挑战赛",
+      "description": "在无法访问公式或梯度的情况下优化未知目标函数！你只能查询函数并观察输出。设计智能采样和优化策略，在有限的评估次数内找到全局最小值。",
+      "prize": "$800 + 云计算算力额度",
+      "rules": ["鼓励使用 AI 辅助 — 让 AI 帮助你实现复杂的优化策略", "允许多次提交，取最优成绩", "评分：基于找到的最优函数值的相对排名", "查询预算严格执行 — 超出将导致资格取消", "Token 使用量将被追踪；高效使用 AI 资源可改善平局排名"],
+      "problems": {
+        "p1": {
+          "title": "黑盒函数最小化",
+          "description": "给定一个黑盒函数 f: R^d → R。你无法看到函数的公式、导数或内部结构。唯一的交互方式是提交查询点 x ∈ R^d 并获取函数值 f(x)。你的目标是用尽可能少的查询次数找到使 f(x) 最小的点 x*。",
+          "inputFormat": "第一行：两个整数 d（维度）和 B（预算 — 最大查询次数）\n第二行：d 对浮点数 lo_i hi_i，定义每个维度的搜索范围 [lo_i, hi_i]\n黑盒函数通过提供的 evaluate API 访问。",
+          "outputFormat": "你找到的最优点：d 个空格分隔的浮点值表示 x*\n系统将评估 f(x*) 并根据达到的最小值对解答进行排名。",
+          "constraints": ["2 ≤ d ≤ 20（维度）", "50 ≤ B ≤ 10,000（查询预算）", "搜索范围: -100 ≤ lo_i < hi_i ≤ 100", "函数可能是多峰的、含噪声的或有平台区域", "每次查询消耗 1 个预算单位", "时间限制: 每个测试用例 120 秒", "内存限制: 2048 MB"],
+          "hints": ["贝叶斯优化（如高斯过程 + 期望改进）对低维问题非常有效", "对于高维问题，考虑 CMA-ES（协方差矩阵自适应进化策略）", "使用拉丁超立方采样进行初始探索", "平衡探索（搜索新区域）与利用（优化已知好的区域）", "考虑使用代理模型来减少昂贵的函数评估次数"]
+        }
+      }
+    }
+  },
+  "mock": {
+    "badge": "演示模式",
+    "demoMode": "演示",
+    "admin": "管理员",
+    "contestant": "选手",
+    "title": "演示模式",
+    "description": "无需注册即可探索 VibeArena 功能",
+    "switchRole": "切换角色",
+    "adminRole": "管理员",
+    "adminDesc": "管理竞赛和用户",
+    "contestantRole": "参赛选手",
+    "contestantDesc": "参加竞赛活动",
+    "quickLinks": "快捷链接",
+    "goToAdmin": "管理控制台",
+    "goToContests": "浏览竞赛",
+    "exitDemo": "退出演示",
+    "hero": {
+      "title": "体验",
+      "highlight": "最公平的 AI 竞赛平台",
+      "description": "亲身体验 VibeArena 如何确保所有选手获得相同资源。零氪金，纯实力。同时体验管理员和选手视角。",
+      "startDemo": "以选手身份体验",
+      "tagline": "零氪金演示"
+    },
+    "cards": {
+      "admin": {
+        "title": "举办竞赛",
+        "description": "看看创建公平的 AI 编程竞赛有多简单",
+        "createContest": "设置 GPU & Token 限制",
+        "manageUsers": "配置可用 AI 模型",
+        "viewStats": "追踪资源使用情况"
+      },
+      "contestant": {
+        "title": "公平竞争",
+        "description": "体验真正公平的竞技场",
+        "browseContests": "与所有人相同的资源",
+        "solveProblems": "带 Token 追踪的 AI 工具",
+        "submitCode": "效率纳入评分"
+      }
+    },
+    "features": {
+      "admin": "公平竞赛设置",
+      "adminDesc": "所有人资源平等",
+      "contestant": "公平竞技场",
+      "contestantDesc": "无付费特权",
+      "ide": "安全沙盒",
+      "ideDesc": "隔离执行环境",
+      "vibe": "Claude Code AI",
+      "vibeDesc": "内置 Token 追踪"
+    },
+    "highlights": {
+      "title": "我们的不同之处",
+      "fairness": {
+        "title": "公平保障",
+        "description": "每位选手获得完全相同的 GPU 时长和 Token 配额。没有例外。"
+      },
+      "scoring": {
+        "title": "资源感知评分",
+        "description": "Token 消耗影响最终得分。高效的提示词才能获胜。"
+      },
+      "transparency": {
+        "title": "完全透明",
+        "description": "实时追踪所有资源使用情况，提供详细分析。"
+      }
+    },
+    "notice": "这是演示环境。无需注册即可体验我们的公平竞赛系统。"
+  }
+}

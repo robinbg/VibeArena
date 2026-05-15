@@ -1,0 +1,28 @@
+# --- Web framework ---
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+
+# --- Data layer ---
+sqlmodel==0.0.22
+SQLAlchemy==2.0.36
+
+# --- Validation / settings ---
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# --- Security / auth ---
+PyJWT==2.10.1
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+
+# --- AI gateway / outbound ---
+httpx==0.28.1
+tiktoken==0.8.0
+
+# --- Realtime ---
+redis==5.2.1
+websockets==14.1
+
+# --- Sandbox runner ---
+docker==7.1.0

@@ -1,0 +1,42 @@
+# Dependencies / build output
+node_modules/
+dist/
+.vite/
+*.zip
+tsconfig.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Python runtime output
+__pycache__/
+*.py[cod]
+backend/.venv/
+backend/.pytest_cache/
+
+# Local databases and runtime state
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+*.sqlite
+*.sqlite3
+
+# Private contest assets: generators, reference solutions, red-team logs,
+# validation state, hidden tests, and unreleased problem banks.
+backend/scripts/_*.py
+backend/scripts/evaluate_ai_one_shot.py
+backend/scripts/redteam_assets/
+
+# Local agent/research materials, not part of the product source release.
+.agents/
+.codex/
+skills/
+open-source/
+
+# Local screenshots and ad-hoc artifacts
+屏幕截图 *.jpg

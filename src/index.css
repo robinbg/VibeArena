@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a4a6a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6a6a8a;
+}
+
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gray-950 text-gray-100 antialiased;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Code editor styles */
+.code-editor {
+  font-family: 'Fira Code', 'JetBrains Mono', 'Consolas', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  tab-size: 2;
+}
+
+/* Terminal styles */
+.terminal {
+  font-family: 'Fira Code', 'JetBrains Mono', 'Consolas', monospace;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.terminal-output {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Gradient backgrounds */
+.gradient-bg {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f0f1a 100%);
+}
+
+.gradient-primary {
+  background: linear-gradient(135deg, #9333ea 0%, #db2777 100%);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glow effects */
+.glow-purple {
+  box-shadow: 0 0 20px rgba(147, 51, 234, 0.3), 0 0 40px rgba(147, 51, 234, 0.1);
+}
+
+.glow-pink {
+  box-shadow: 0 0 20px rgba(219, 39, 119, 0.3), 0 0 40px rgba(219, 39, 119, 0.1);
+}
+
+/* Animation utilities */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(147, 51, 234, 0.4); }
+  50% { box-shadow: 0 0 40px rgba(147, 51, 234, 0.6); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* File tree styles */
+.file-tree-item {
+  @apply flex items-center gap-2 px-2 py-1 rounded cursor-pointer transition-colors;
+}
+
+.file-tree-item:hover {
+  @apply bg-gray-800;
+}
+
+.file-tree-item.active {
+  @apply bg-purple-900/30 text-purple-300;
+}
+
+/* Button styles */
+.btn-primary {
+  @apply px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-medium rounded-lg 
+         hover:from-purple-500 hover:to-pink-500 transition-all duration-200 
+         focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 focus:ring-offset-gray-900;
+}
+
+.btn-secondary {
+  @apply px-4 py-2 bg-gray-800 text-gray-200 font-medium rounded-lg 
+         hover:bg-gray-700 transition-all duration-200 border border-gray-700
+         focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2 focus:ring-offset-gray-900;
+}
+
+/* Input styles */
+.input-dark {
+  @apply w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded-lg text-gray-100
+         placeholder-gray-500 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500
+         transition-colors duration-200;
+}
+
+/* Card styles */
+.card-dark {
+  @apply bg-gray-900/50 border border-gray-800 rounded-xl backdrop-blur-sm;
+}
+
+/* Tab styles */
+.tab-button {
+  @apply px-4 py-2 text-sm font-medium transition-colors duration-200;
+}
+
+.tab-button.active {
+  @apply text-purple-400 border-b-2 border-purple-500;
+}
+
+.tab-button:not(.active) {
+  @apply text-gray-400 hover:text-gray-200;
+}
+
+/* Syntax highlighting base */
+.syntax-keyword { color: #c084fc; }
+.syntax-string { color: #4ade80; }
+.syntax-number { color: #f472b6; }
+.syntax-comment { color: #6b7280; font-style: italic; }
+.syntax-function { color: #60a5fa; }
+.syntax-variable { color: #f9fafb; }
+.syntax-operator { color: #f472b6; }
